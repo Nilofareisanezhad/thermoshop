@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THERMO SHOP | فروش المنت و تجهیزات حرارتی</title>
+<style>
+ body {font-family: Tahoma, sans-serif; background:#f7f7f7; color:#222; padding:20px;}
+ header {text-align:center; padding:20px; background:#d32f2f; color:white; border-radius:8px;}
+ h1 {margin:0;font-size:26px;}
+ h2 {margin-top:20px;color:#1976d2;}
+ ul {list-style:none; padding:0;}
+ li {margin-bottom:8px;}
+ .contact {margin-top:25px; text-align:center;}
+ .contact a {display:inline-block; margin:5px; padding:10px 18px; background:#388e3c; color:white; border-radius:6px; text-decoration:none;}
+ footer {text-align:center; margin-top:30px; font-size:14px; color:#555;}
+</style>
+</head>
+<body>
+
+<header>
+ <h1>⚡ THERMO SHOP | فروش المنت و تجهیزات حرارتی ⚡</h1>
+</header>
+
+<h2>📌 المنت‌ها</h2>
+<ul>
+<li>فلنج دار، میله‌ای، شیشه‌ای، کویل، نواری، سرامیکی، سیلیکونی، کارتریجی، فشنگی، مخزنی</li>
+<li>برندهای معتبر: JUMO، Watlow، Chromalox، OMEGA</li>
+</ul>
+
+<h2>📌 ترموستات‌ها</h2>
+<ul>
+<li>مکانیکی، دیجیتال، هوشمند، مایع، گازی، اتاقی، صنعتی، فن کویل، پکیج، ترموکوپل</li>
+<li><strong>JUMO heatTHERM P300 کد 602090</strong></li>
+</ul>
+
+<h2>📌 ترموکوپل‌ها و سنسورها</h2>
+<ul>
+<li>دقت بالا، مناسب صنایع و آزمایشگاه</li>
+<li>برندهای معتبر: JUMO، OMEGA، WIKA</li>
+</ul>
+
+<h2>📌 ملزومات حرارتی</h2>
+<ul>
+<li>کابل‌های حرارتی و سیم نیکل کروم</li>
+<li>پایه‌ها و نگهدارنده المنت</li>
+<li>اتصالات و فلنج‌ها</li>
+<li>ترمینال و کانکتور حرارتی</li>
+<li>عایق‌ها و روکش‌های نسوز</li>
+<li>کنترل‌کننده‌های دما</li>
+<li>تجهیزات نصب و سرویس حرارتی</li>
+</ul>
+
+<div class="contact">
+ <h2>📞 تماس سریع</h2>
+ <a href="tel:+989386170255">تماس</a>
+ <a href="https://wa.me/989386170255" target="_blank">واتساپ</a>
+</div>
+
+<footer>
+📍 THERMO SHOP – تهران • گارانتی معتبر • فاکتور رسمی • ارسال به سراسر کشور
+</footer>
+
+</body>
+</html>
